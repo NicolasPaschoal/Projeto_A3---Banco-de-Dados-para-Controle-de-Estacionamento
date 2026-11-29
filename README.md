@@ -22,6 +22,9 @@ Este projeto tem como objetivo desenvolver um banco de dados, contemplando as et
 
 - SQL
 - SQLite
+- BrModelo (Versão Web)
+- BrModelo (Versão App)
+- DB Browser for SQLite
 
 ## Alunos
 
