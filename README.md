@@ -1,5 +1,14 @@
 # Projeto A3 - Banco de Dados para Controle de Estacionamento
 
+## Alunos
+
+| Nome | RA |
+|------|----|
+| Nícolas Raphael Paschoal | 825125318 |
+| Felipe Neves de Carvalho | 82510459 |
+| Vitor Felix Costa | 825121829 |
+| Gabriel Rosa Bravo | 82515327 |
+
 ## Sobre o projeto
 
 Este projeto tem como objetivo desenvolver um banco de dados, contemplando as etapas de modelagem conceitual, lógica e física. Ao final, o trabalho será apresentado como nosso **Projeto A3**, para a conclusão do semestre na **Universidade São Judas Tadeu – Campus Butantã**.
@@ -24,14 +33,6 @@ Na prática, o sistema acompanha o ciclo completo do veículo no pátio: registr
 5. Inserção de dados.
 6. Desenvolvimento de consultas SQL.
 
-## Tecnologias utilizadas
-
-- SQL
-- SQLite
-- BrModelo (Versão Web)
-- BrModelo (Versão App)
-- DB Browser for SQLite
-
 ## Como Reproduzir o Banco (DB Browser for SQLite)
 
 1. Baixe ou clone este repositório.
@@ -43,12 +44,22 @@ Na prática, o sistema acompanha o ciclo completo do veículo no pátio: registr
    3. `sql/02-dados.sql`
    4. `sql/03-consultas.sql`
 
+## Diagramas do Projeto
 
-## Alunos
+[📁 Visualizar o diagrama conceitual](https://github.com/NicolasPaschoal/Projeto_A3---Banco-de-Dados-para-Controle-de-Estacionamento/tree/main/docs/01-conceitual)
 
-| Nome | RA |
-|------|----|
-| Nícolas Raphael Paschoal | 825125318 |
-| Felipe Neves de Carvalho | 82510459 |
-| Vitor Felix Costa | 825121829 |
-| Gabriel Rosa Bravo | 82515327 |
+[📁 Visualizar o diagrama lógico](https://github.com/NicolasPaschoal/Projeto_A3---Banco-de-Dados-para-Controle-de-Estacionamento/tree/main/docs/02-logico)
+
+[📁 Visualizar o diagrama lógico](https://github.com/NicolasPaschoal/Projeto_A3---Banco-de-Dados-para-Controle-de-Estacionamento/tree/main/docs/03-fisico)
+
+## Tecnologias utilizadas
+
+- SQL
+- SQLite
+- BrModelo (Versão Web)
+- BrModelo (Versão App)
+- DB Browser for SQLite
+
+
+
+
